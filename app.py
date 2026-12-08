@@ -16,3 +16,5 @@ else:
 print("Student:", name)
 print("Marks:", marks)
 print("Grade:", grade)
+
+print("Thank you for using Student Grade Calculator!")
